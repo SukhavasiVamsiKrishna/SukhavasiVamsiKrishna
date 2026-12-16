@@ -53,7 +53,6 @@ I'm an **Devops Engineer** with an interest in **DevOps, Cloud Computing, and Au
 
 ## 🚀 Featured Projects
 
-> Replace the example repository links below with your actual project URLs before publishing.
 
 - **AWS Infrastructure with Terraform** — VPC, subnets, route tables, security groups, IAM roles, and EKS practice.
 - **Amazon S3 Practice** — Bucket management, storage, and AWS CLI exercises.
@@ -95,10 +94,10 @@ Linux → Git/GitHub → Docker → Jenkins/CI-CD → AWS → Terraform → Kube
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vamsi-krishna-analyst-capgemini/">
+  <a href="https://www.linkedin.com/in/vamsikrishnasukhavasi/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:kvamsikrishna789@gmail.com">
+  <a href="mailto:vamsikrishna1476@gmail.com">
     <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/SukhavasiVamsiKrishna">
