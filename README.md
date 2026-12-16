@@ -94,7 +94,7 @@ Linux → Git/GitHub → Docker → Jenkins/CI-CD → AWS → Terraform → Kube
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vamsikrishnasukhavasi/">
+  <a href="https://www.linkedin.com/in/vamsikrishnasukhavasi">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:vamsikrishna1476@gmail.com">
