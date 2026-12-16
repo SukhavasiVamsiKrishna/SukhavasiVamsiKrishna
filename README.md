@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Vamsi+Krishna;Associate+AI%2FML+Engineer;Exploring+AWS%2C+Terraform+%26+Kubernetes;Building+cloud+and+automation+projects" alt="Typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Vamsi+Krishna;Devops+%2F+Engineer;Exploring+AWS%2C+Terraform+%26+Kubernetes;Building+cloud+and+automation+projects" alt="Typing introduction" />
   </a>
 </p>
 
