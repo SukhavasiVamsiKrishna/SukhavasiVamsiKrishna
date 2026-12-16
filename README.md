@@ -1,57 +1,113 @@
+<!-- HEADER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=230&section=header&text=Vamsi%20Krishna%20Sukhavasi&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DevOps%20Engineer%20%7C%20Cloud%20and%20Automation&descSize=19&descAlignY=58" alt="Vamsi Krishna banner" width="100%" />
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Vamsi+Krishna;Associate+AI%2FML+Engineer;Exploring+AWS%2C+Terraform+%26+Kubernetes;Building+cloud+and+automation+projects" alt="Typing introduction" />
+  </a>
+</p>
 
-# Hi, I'm Vamsi Krishna 👋
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SukhavasiVamsiKrishna&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/SukhavasiVamsiKrishna?label=Followers&style=for-the-badge&color=0e75b6&logo=github" alt="GitHub followers" />
+  <img src="https://img.shields.io/badge/Open%20to-Collaboration-2ea44f?style=for-the-badge" alt="Open to collaboration" />
+</p>
 
-### DevOps Engineer | AWS | Terraform | Kubernetes | Cloud Automation
-
-Building resilient cloud infrastructure and scalable pipelines, one commit at a time.
-
-![Profile Views](https://komarev.com/ghpvc/?username=SukhavasiVamsiKrishna&color=blue)
-
-</div>
+<p align="center">
+  <img src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif" alt="Coding animation" width="360" />
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- DevOps Engineer passionate about Cloud and Automation.
-- Working with AWS and Infrastructure as Code.
-- Learning Kubernetes, Docker and CI/CD.
-- Interested in building scalable cloud infrastructure.
-- Open to collaboration and learning opportunities.
+I'm an **Devops Engineer** with an interest in **DevOps, Cloud Computing, and Automation**. I enjoy learning how to build, deploy, and manage reliable cloud infrastructure using modern tools.
 
-## 🛠️ Technical Skills
-
-| Category | Technologies |
+| | |
 |---|---|
-| Cloud | AWS, EC2, S3, IAM, VPC, EKS |
-| DevOps | Git, GitHub, Jenkins |
-| IaC | Terraform |
-| Containers | Docker, Kubernetes |
-| OS | Linux, Amazon Linux |
-| Scripting | Python, Bash |
-
-## 🚀 Featured Projects
-
-- **AWS Infrastructure with Terraform** – Creating VPC, subnets, IAM roles and EKS clusters.
-- **AWS S3 Projects** – Working with cloud storage and bucket management.
-- **CI/CD Automation** – Practicing automated build and deployment pipelines.
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SukhavasiVamsiKrishna&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SukhavasiVamsiKrishna&layout=compact&theme=tokyonight)
-
-## 🤝 Connect With Me
-
-- GitHub: https://github.com/SukhavasiVamsiKrishna
+| 🔭 **Currently working on** | Devops and cloud-related projects |
+| 🌱 **Currently learning** | AWS  · AZURE · Terraform · Kubernetes · Docker |
+| ⚙️ **Interested in** | CI/CD · Infrastructure as Code · Cloud Automation |
+| 💬 **Ask me about** |  Devops, AWS & Azure |
+| 🤝 **Looking to collaborate on** | Cloud and DevOps projects |
 
 ---
 
-<div align="center">
+## 🛠️ Tech Stack
 
-### Thanks for visiting my profile! ⭐
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,git,github,linux,bash,python&theme=dark&perline=5" alt="Technology icons" />
+</p>
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Cloud-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/IaC-Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Containers-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Orchestration-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/CI%2FCD-Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+> Replace the example repository links below with your actual project URLs before publishing.
+
+- **AWS Infrastructure with Terraform** — VPC, subnets, route tables, security groups, IAM roles, and EKS practice.
+- **Amazon S3 Practice** — Bucket management, storage, and AWS CLI exercises.
+- **Kubernetes / EKS Practice** — Cluster and worker-node management using `kubectl`.
+- **CI/CD Learning Projects** — Practising automated build and deployment workflows.
+
+---
+
+## 🗺️ Learning Roadmap
+
+```text
+Linux → Git/GitHub → Docker → Jenkins/CI-CD → AWS → Terraform → Kubernetes
+```
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=SukhavasiVamsiKrishna&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub statistics" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SukhavasiVamsiKrishna&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SukhavasiVamsiKrishna&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub contribution streak" />
+</p>
+
+<!-- Contribution snake: generated by .github/workflows/snake.yml -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SukhavasiVamsiKrishna/SukhavasiVamsiKrishna/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SukhavasiVamsiKrishna/SukhavasiVamsiKrishna/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/SukhavasiVamsiKrishna/SukhavasiVamsiKrishna/output/github-snake.svg" width="100%" />
+  </picture>
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vamsi-krishna-analyst-capgemini/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:kvamsikrishna789@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/SukhavasiVamsiKrishna">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center"><i>"Automate the repetitive. Learn continuously. Build what matters."</i></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=120&section=footer" alt="Footer banner" width="100%" />
+</p>
